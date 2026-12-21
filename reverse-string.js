@@ -6,5 +6,8 @@ const reverseString = (str) => {
   }
   return result;
 };
-console.log(reverseString("Le Reacteur"));
-console.log(reverseString("I Love Code"));
+if (require.main === module) {
+  console.log(reverseString("Le Reacteur"));
+  console.log(reverseString("I Love Code"));
+}
+module.exports = reverseString;
