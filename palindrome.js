@@ -21,4 +21,7 @@ const palindrome = (str) => {
   }
 };
 
-console.log(palindrome("Aromate et Amora"));
+if (require.main === module) {
+  console.log(palindrome("Aromate et Amora"));
+}
+module.exports = palindrome;

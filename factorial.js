@@ -7,6 +7,9 @@ const factorial = (num) => {
   return total;
 };
 
-const result = factorial(3);
+if (require.main === module) {
+  const result = factorial(3);
 
-console.log(result);
+  console.log(result);
+}
+module.exports = factorial;
